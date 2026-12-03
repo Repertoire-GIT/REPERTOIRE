@@ -24,8 +24,8 @@
 <main>
 <div class="mark">Repertoire</div>
 <h1>Repertoire privacy policy</h1>
-<p><em>Effective 26 November 2026.</em></p>
-<p>Repertoire is a workout tracker that works entirely on your phone. It has no accounts, no servers, no analytics, no ads and no tracking. The developer can't see your workouts or anything else you put in the app.</p>
+<p><em>Effective 26 November 2026. Updated 27 November 2026: progress photos, importing from other apps, and backups in your iCloud Drive. Updated 28 November 2026: form-check videos. Updated 29 November 2026: optional crash reports. Updated 3 December 2026: outdoor runs and location.</em></p>
+<p>Repertoire is a workout tracker that works entirely on your phone. It has no accounts, no servers, no analytics, no ads and no tracking. The developer can't see your workouts or anything else you put in the app. The one exception is crash reports, which are off unless you switch them on (see section 6).</p>
 <p>This policy explains what the app keeps on your phone, and the few ways information can leave your phone, always because you chose to send it.</p>
 <p><strong>Who we are:</strong> Repertoire is made by Daninjo Holband, an independent developer. <strong>Contact:</strong> <a href="mailto:repsup1@outlook.com">repsup1@outlook.com</a></p>
 <h2>1. What stays on your phone</h2>
@@ -35,13 +35,18 @@
 <li>body weight entries and height, if you enter them
 <li>your training profile: goal, sex (if you choose to give it), experience, days per week, session length, your gym's equipment, and any notes you write (for example injuries to avoid)
 <li>friends' progress you've added (see section 5)
+<li>progress photos and form-check videos, if you add any (see below)
 <li>settings such as units, reminders and rest times
 </ul>
 <p>Ranks, records, grades and statistics are calculated on your phone from your logged sets; they are not sent anywhere. Reminders and rest-timer alerts are scheduled on your phone; no push service is used.</p>
 <p>The app reads your clipboard only when you tap a "Paste" button.</p>
+<p><strong>Progress photos and the camera:</strong> the app uses your camera or photo library only when you tap "Take photo" or "Choose photo". The photo you take or pick is copied into the app's own storage and stays there: it isn't uploaded, isn't added to your photo library, and isn't included in backup files you export (it is part of your iPhone's own device backup, like other app data). Deleting a photo in the app, or deleting the app, removes it. A file from Strong or Hevy that you import is read on your phone in the same way.</p>
+<p><strong>Form-check videos, the camera and the microphone:</strong> the app uses your camera (and microphone, for the sound in the clip) only when you tap "Record a set", and your video library only when you tap "From library". The clip is copied into the app's own storage, linked to that exercise, and stays there just like progress photos: it isn't uploaded, isn't added to your library, and isn't in backup files you export. Sharing a clip happens only when you tap Share and pick where it goes. Deleting a clip in the app, or deleting the app, removes it.</p>
+<p><strong>Outdoor runs and your location:</strong> the app uses your location only while you track a run (from the moment you open the run screen until you finish or close it), to measure your distance, pace and speed. It asks for "While Using the App" permission, never "Always". While a run is going it keeps measuring with your phone locked, and iPhone shows its blue location indicator so you can see it. The route (the GPS points of your run), your splits and the run's times are saved in the app's own storage with the workout and are never uploaded. The developer can't see where you ran. Deleting the run, or deleting the app, removes them.</p>
 <p><strong>Deleting your data:</strong> you can delete workouts and other items in the app. Deleting the app removes everything it stored on your phone. The developer holds no copy, so there is nothing else to delete.</p>
 <h2>2. Backups you export</h2>
-<p>"Export all data" creates a file with your data and opens your phone's share sheet. Where that file goes (Files, iCloud Drive, email, a computer) is your choice, and the service you pick handles it under its own terms. The app never uploads backups by itself.</p>
+<p>"Export all data" creates a file with your data and opens your phone's share sheet. Where that file goes (Files, iCloud Drive, email, a computer) is your choice, and the service you pick handles it under its own terms. If you've tracked outdoor runs, the file includes their routes, so keep that in mind before sending it to someone. The app never uploads backups by itself.</p>
+<p><strong>Automatic backups in your iCloud Drive:</strong> if you're signed in to iCloud with iCloud Drive on, the app also saves a copy of its automatic backups in its own folder in your iCloud Drive (Files → Repertoire), so they survive deleting the app and come back on a new phone. iOS stores and syncs that folder in your personal iCloud account under Apple's terms; the app itself sends nothing to any server, and the developer has no access to your iCloud. Turn it off in Settings → iCloud Drive, and delete the files in the Files app if you want them gone.</p>
 <h2>3. Emails you send us (suggestions and feedback)</h2>
 <p>Three places in the app open your own mail app with a draft addressed to <a href="mailto:repsup1@outlook.com">repsup1@outlook.com</a>: "Contact and feedback" in Settings, "Suggest adding this to the app" on exercises you created, and "Suggest it to us" when a search finds nothing.</p>
 <ul>
@@ -65,13 +70,17 @@
 <li><strong>Progress code</strong> ("Share my progress"): the display name you type, your rank and best set for each main lift, overall rank, number of workouts in the last 4 weeks, weekly-goal streak, lifetime weight lifted, the date, and a random code that lets your friends' apps recognise an updated snapshot from you. It never contains your body weight, weigh-ins or workout history. The app shows exactly what's in it before you share.
 <li><strong>Friends' codes you add</strong> are stored only on your phone, are included in backups you export, and can be removed at any time.
 </ul>
-<h2>6. Beta testing through TestFlight</h2>
-<p>If you test Repertoire through Apple's TestFlight, Apple may share crash reports and feedback you choose to submit with the developer, as described in Apple's TestFlight terms. That is handled by Apple, not by the app.</p>
-<h2>7. Children</h2>
+<h2>6. Crash reports (only if you switch them on)</h2>
+<p>Crash reports are off by default. You can switch them on during setup or in Settings → App → Send crash reports, and off again at any time. While they're off, the crash-reporting service isn't started at all.</p>
+<p>When they're on and the app crashes, it sends the technical details of that crash to Sentry (Functional Software, Inc.), the service that collects them for the developer: the error and where in the app's code it happened, the app version, your iPhone model and iOS version. It never sends your name, your workouts, body weight, photos or videos, your IP address, screenshots, or what you tapped. Crash reports are used only to find and fix bugs, are not linked to you, and Sentry keeps them for a limited time under its own privacy policy (sentry.io/privacy).</p>
+<p>If you test Repertoire through Apple's TestFlight, Apple may also share crash reports and feedback you choose to submit with the developer, as described in Apple's TestFlight terms. That is handled by Apple, not by the app.</p>
+<h2>7. Repertoire Pro purchases</h2>
+<p>Repertoire Pro is bought through Apple's App Store with your Apple ID. Apple handles the payment and your payment details; the developer never sees your name, email address or card. The app only asks Apple, on your phone, which Pro plan this Apple ID owns and when it renews, and keeps that answer on your phone so Pro works offline. There's no account and nothing about your purchase is sent to the developer. Apple's own privacy policy covers the purchase (apple.com/legal/privacy). To cancel a subscription, use Settings → Apple ID → Subscriptions on your iPhone.</p>
+<h2>8. Children</h2>
 <p>Repertoire is not directed at children under 13 and doesn't knowingly receive information from them.</p>
-<h2>8. Your rights</h2>
+<h2>9. Your rights</h2>
 <p>Because the app keeps your data on your phone, you're in control of it: you can view, export and delete it at any time. For emails you've sent us, you can ask us at <a href="mailto:repsup1@outlook.com">repsup1@outlook.com</a> to see, correct or delete them, and you can complain to your local data protection authority.</p>
-<h2>9. Changes</h2>
+<h2>10. Changes</h2>
 <p>If this policy changes, the new version will be published at the same address with a new effective date. Significant changes will also be mentioned in the app's release notes.</p>
 </main>
 </body>
